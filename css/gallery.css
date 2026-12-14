@@ -41,6 +41,9 @@
     --clr-darkGrey: #313030;
     --clr-lightBrown: #a68e8e;
 }
+html {
+    scrollbar-gutter: stable;
+}
 body {
     width: 100%;
     max-width: 90rem;
@@ -48,7 +51,6 @@ body {
     height: 100vh;
     background-color: var(--clr-offWhite);
     color: var(--clr-blk);
-    scrollbar-gutter: stable;
     cursor: default;
 }
 nav.menu-open .hamburger-menu .bars::before {
@@ -162,7 +164,6 @@ nav.menu-open .hamburger-menu .bars::after {
     transform: translate(-50%, -50%);
     width: 65vw;
     height: 85vh;
-    touch-action: none;
     pointer-events: none;
     z-index: 3;
 }
@@ -183,12 +184,6 @@ nav.menu-open .hamburger-menu .bars::after {
 }
 .lightbox > img.active {
     display: block;
-}
-.lightbox > img.zoom {
-    transform: scale(1.5);
-}
-.lightbox > img.drag {
-    transition: none;
 }
 .lightbox .btn {
     position: absolute;
@@ -224,7 +219,6 @@ nav.menu-open .hamburger-menu .bars::after {
     width: 100%;
     height: 100%;
     background: var(--clr-blk);
-    touch-action: none;
     z-index: 2;
 }
 .overlay.active {
@@ -280,11 +274,6 @@ footer .quick-links ul li {
     font-weight: 300;
     letter-spacing: .5px;
     font-size: clamp(.85rem, 3vw, .9rem);
-}
-@media (hover: hover) {
-    .lightbox > img.zoom {
-        transform: scale(1.25);
-    }
 }
 @media (hover: none) {
     .lightbox .btn {
