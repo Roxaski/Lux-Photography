@@ -657,24 +657,13 @@ footer .quick-links ul li {
 }
 @media (prefers-reduced-motion: reduce) {
     .bars::before,
-    .bars::after {
-        transition: none;
-    }
+    .bars::after,
     nav .links,
-    nav.menu-open .links {
-        transition: none;
-    }
-    .links ul li a::before {
-        transition: none;
-    }
-    .hero-section .title .chevron {
-        animation: none;
-        visibility: visible;
-    }
+    nav.menu-open .links,
+    .links ul li a::before,
+    .hero-section .title .chevron,
     .hero-section #fade_in_animation_one,
-    .hero-section #fade_in_animation_two {
-        animation: none;
-    }
+    .hero-section #fade_in_animation_two,
     #discover .img-wrapper img,
     #discover .img-wrapper:hover img {
         transition: none;

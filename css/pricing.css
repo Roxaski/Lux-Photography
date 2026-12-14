@@ -479,13 +479,9 @@ footer .quick-links ul li {
 }
 @media (prefers-reduced-motion: reduce) {
     .bars::before,
-    .bars::after {
-        transition: none;
-    }
+    .bars::after,
     nav .links,
-    nav.menu-open .links {
-        transition: none;
-    }
+    nav.menu-open .links,
     .links ul li a::before {
         transition: none;
     }
